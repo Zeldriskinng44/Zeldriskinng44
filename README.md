@@ -41,17 +41,14 @@
 </h2>
 
   <div align="center">
-    <a href="https://www.instagram.com/itsysx.v1/" target="_blank">
+    <a href="https://www.instagram.com/zeldris_44/" target="_blank">
       <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" />
     </a>
-    <a href="https://discord.gg/vihub" target="_blank">
+    <a href="https://discord.gg/" target="_blank">
       <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=5865F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Discord" />
     </a>
-    <a href="mailto:yousexv1@gmail.com" target="_blank">
+    <a href="mailto:hakimrajawi278@gmail.com" target="_blank">
       <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
-    </a>
-    <a href="https://www.twitch.tv/iamysx" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Twitch" />
     </a>
   </div>
 
@@ -83,6 +80,7 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
 <h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> UI/UX & Design</h3>
