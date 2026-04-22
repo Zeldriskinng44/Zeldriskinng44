@@ -1,12 +1,12 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=YSWCDCSF4H3N&format=png&color=FFDF80ff" width="20">  GitHub Accounts
 </h2>
   
-  <p align="center" style="color: #FFDF80;">
-    <strong>#My GitHub Profiles</strong><br>
-    + old: itszeldris<br>
-    + main: its_zeldris<br>
-    + organization: Digital-platform
-  </p>
+  ```txt
+  #My GitHub Profiles
+  + old: itszeldris
+  + main: its_zeldris
+  + organization: Digital-platform
+  ```
   <table border="0">
     <tr>
       <td>
@@ -27,15 +27,15 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=29vYE34XXjYr&format=png&color=FFDF80ff" width="20"> My Information
 </h2>
 
-  <p align="center" style="color: #FFDF80;">
-    <strong># My Information</strong><br>
-    + name: Ahmed<br>
-    + username: itszeldris<br>
-    + age: 20<br>
-    + job: Developer<br>
-    + hobbies: nights of code black coffee music anime gaming<br>
-    + about_me: i break and build in silence i move in shadows i let results speak
-  </p>
+  ```txt
+  # My Information
+  + name: Ahmed
+  + username: itszeldris
+  + age: 20
+  + job: Developer
+  + hobbies: nights of code black coffee music anime gaming
+  + about_me: i break and build in silence i move in shadows i let results speak
+  ```
 
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=86812&format=png&color=FFDF80ff" width="20"> Connect With Me
 </h2>
