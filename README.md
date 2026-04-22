@@ -14,7 +14,7 @@
         <p align="center">
           <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=FFDF80ff&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%F0%9F%91%8B+Welcome+to+my+profile;+I%27m+Ahmed+Aka+Zeldris;;" alt="Typing   "/>
           <br>
-          <img width="150" align="center" src="https://komarev.com/ghpvc/?username=itskonv1&label=Profile%20Visitor&color=FFDF80&style=for-the-badge" alt="Profile Visitor Counter"/>
+          <img width="150" align="center" src="https://komarev.com/ghpvc/?username=itszeldris&label=Profile%20Visitor&color=FFDF80&style=for-the-badge" alt="Profile Visitor Counter"/>
           <br>  
         </p>
       </td>
@@ -112,8 +112,8 @@
   </h2>
 
   <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=itskonv1&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=true&count_private=true&theme=react" height="150" />
-    <img src="https://streak-stats.demolab.com?user=itskonv1&locale=en&mode=daily&theme=react" height="150" />
+    <img src="https://github-readme-stats.vercel.app/api?username=itszeldris&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=true&count_private=true&theme=react" height="150" />
+    <img src="https://streak-stats.demolab.com?user=itszeldris&locale=en&mode=daily&theme=react" height="150" />
   </div>
 
   <h2 align="center" >
@@ -121,7 +121,7 @@
   </h2>
 
   <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=itskonv1&layout=compact&langs_count=8&theme=react" height="150" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=itszeldris&layout=compact&langs_count=8&theme=react" height="150" />
   </div>
 
   <h2 align="center">
@@ -129,8 +129,8 @@
   </h2>
 
   <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=itskonv1&theme=nord&column=-1" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=itskonv1&theme=react" height="300" />
+    <img src="https://github-profile-trophy.vercel.app/?username=itszeldris&theme=nord&column=-1" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=itszeldris&theme=react" height="300" />
   </div>
 
 <h2 align="center">
