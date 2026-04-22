@@ -1,10 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=200&section=header&text=VIPlatform&fontSize=60&fontColor=FFD700&animation=twinkling" width="100%" alt="Header">
-</p>
-
-
-
-<h2 align="center"><img src="https://img.icons8.com/?size=100&id=YSWCDCSF4H3N&format=png&color=FFD700ff" width="20">  GitHub Accounts
+<h2 align="center"><img src="https://img.icons8.com/?size=100&id=YSWCDCSF4H3N&format=png&color=FFDF80ff" width="20">  GitHub Accounts
 </h2>
   
   ```txt
@@ -18,11 +12,10 @@
       <td>
         <br>
         <p align="center">
-          <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=FFD700ff&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%F0%9F%91%8B+Welcome+to+my+profile;+I%27m+Youssef+AKA+YSX;;" alt="Typing   "/>
+          <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=FFDF80ff&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%F0%9F%91%8B+Welcome+to+my+profile;+I%27m+Youssef+AKA+YSX;;" alt="Typing   "/>
           <br>
-          <img width="150" align="center" src="https://komarev.com/ghpvc/?username=itskonv1&label=Profile%20Visitor&color=FFD700&style=for-the-badge" alt="Profile Visitor Counter"/>
+          <img width="150" align="center" src="https://komarev.com/ghpvc/?username=itskonv1&label=Profile%20Visitor&color=FFDF80&style=for-the-badge" alt="Profile Visitor Counter"/>
           <br>  
-          <img width="280" align="center" src="https://github-widgetbox.vercel.app/api/profile?username=itskonv1&data=followers,repositories,stars,commits&theme=viridescent" alt="GitHub Stats"/>
         </p>
       </td>
       <td>
@@ -31,20 +24,20 @@
     </tr>
   </table>
 
-<h2 align="center"><img src="https://img.icons8.com/?size=100&id=29vYE34XXjYr&format=png&color=FFD700ff" width="20"> My Information
+<h2 align="center"><img src="https://img.icons8.com/?size=100&id=29vYE34XXjYr&format=png&color=FFDF80ff" width="20"> My Information
 </h2>
 
   ```txt
   # My Information
-  + name: youssef
-  + username: itskonv1
-  + age: 22
-  + job: Full-Stack Developer
+  + name: Ahmed
+  + username: itszeldris
+  + age: 20
+  + job: Developer
   + hobbies: nights of code black coffee music anime gaming
   + about_me: i break and build in silence i move in shadows i let results speak
   ```
 
-<h2 align="center"><img src="https://img.icons8.com/?size=100&id=86812&format=png&color=FFD700ff" width="20"> Connect With Me
+<h2 align="center"><img src="https://img.icons8.com/?size=100&id=86812&format=png&color=FFDF80ff" width="20"> Connect With Me
 </h2>
 
   <div align="center">
@@ -63,10 +56,10 @@
   </div>
 
 <h2 align="center">
-  <img src="https://img.icons8.com/?size=100&id=9078&format=png&color=FFD700ff" width="20"> My Favorite Tools And Technologies
+  <img src="https://img.icons8.com/?size=100&id=9078&format=png&color=FFDF80ff" width="20"> My Favorite Tools And Technologies
 </h2>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> Programming Languages</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> Programming Languages</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
@@ -79,7 +72,7 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> Web Technologies & Frameworks</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> Web Technologies & Frameworks</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -92,7 +85,7 @@
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> Databases</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> Databases</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -100,7 +93,7 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> UI/UX & Design</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> UI/UX & Design</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
@@ -109,7 +102,7 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> Development Tools & Testing</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> Development Tools & Testing</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
@@ -120,7 +113,7 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> DevOps & Cloud</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> DevOps & Cloud</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
@@ -131,7 +124,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
-<h3 align="center" style="color: #FFD700ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFD700ff" width="20"> CI/CD & Automation</h3>
+<h3 align="center" style="color: #FFDF80ff;"><img src="https://img.icons8.com/?size=100&id=25702&format=png&color=FFDF80ff" width="20"> CI/CD & Automation</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
@@ -140,7 +133,7 @@
 </p>
 
   <h2 align="center">
-  <img src="https://img.icons8.com/?size=100&id=8302&format=png&color=FFD700ff" width="20"> GitHub Stats
+  <img src="https://img.icons8.com/?size=100&id=8302&format=png&color=FFDF80ff" width="20"> GitHub Stats
   </h2>
 
   <div align="center">
@@ -149,7 +142,7 @@
   </div>
 
   <h2 align="center" >
-  <img src="https://img.icons8.com/?size=100&id=10249&format=png&color=FFD700ff" width="20"> Languages Used
+  <img src="https://img.icons8.com/?size=100&id=10249&format=png&color=FFDF80ff" width="20"> Languages Used
   </h2>
 
   <div align="center">
@@ -157,7 +150,7 @@
   </div>
 
   <h2 align="center">
-  <img src="https://img.icons8.com/?size=100&id=9762&format=png&color=FFD700ff" width="20"> Trophy Case & Contribution Graph 
+  <img src="https://img.icons8.com/?size=100&id=9762&format=png&color=FFDF80ff" width="20"> Trophy Case & Contribution Graph 
   </h2>
 
   <div align="center">
@@ -166,7 +159,7 @@
   </div>
 
 <h2 align="center">
-  <img src="https://img.icons8.com/?size=100&id=10249&format=png&color=FFD700ff" width="20"> Pac-Man Contribution Game
+  <img src="https://img.icons8.com/?size=100&id=10249&format=png&color=FFDF80ff" width="20"> Pac-Man Contribution Game
 </h2>
 
 <p align="center">
