@@ -7,7 +7,7 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=YSWCDCSF4H3N&format=png&color=FFD700ff" width="20">  GitHub Accounts
 </h2>
   
-  ```diff
+  ```txt
   #My GitHub Profiles
   + old: itszeldris
   + main: its_zeldris
@@ -34,7 +34,7 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=29vYE34XXjYr&format=png&color=FFD700ff" width="20"> My Information
 </h2>
 
-  ```diff
+  ```txt
   # My Information
   + name: youssef
   + username: itskonv1
