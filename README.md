@@ -19,7 +19,7 @@
         </p>
       </td>
       <td>
-        <img alt="Code GIF" src="assets/images/panda.gif" style="max-width: 300px; border-radius: 10px;">
+        <img alt="Code GIF" src="assets/images/zeldris.gif" style="max-width: 300px; border-radius: 10px;">
       </td>
     </tr>
   </table>
