@@ -1,12 +1,12 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=YSWCDCSF4H3N&format=png&color=FFDF80ff" width="20">  GitHub Accounts
 </h2>
   
-  ```txt
-  #My GitHub Profiles
-  + old: itszeldris
-  + main: its_zeldris
-  + organization: Digital-platform
-  ```
+  <p align="center" style="color: #FFDF80;">
+    <strong>#My GitHub Profiles</strong><br>
+    + old: itszeldris<br>
+    + main: its_zeldris<br>
+    + organization: Digital-platform
+  </p>
   <table border="0">
     <tr>
       <td>
@@ -27,15 +27,15 @@
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=29vYE34XXjYr&format=png&color=FFDF80ff" width="20"> My Information
 </h2>
 
-  ```txt
-  # My Information
-  + name: Ahmed
-  + username: itszeldris
-  + age: 20
-  + job: Developer
-  + hobbies: nights of code black coffee music anime gaming
-  + about_me: i break and build in silence i move in shadows i let results speak
-  ```
+  <p align="center" style="color: #FFDF80;">
+    <strong># My Information</strong><br>
+    + name: Ahmed<br>
+    + username: itszeldris<br>
+    + age: 20<br>
+    + job: Developer<br>
+    + hobbies: nights of code black coffee music anime gaming<br>
+    + about_me: i break and build in silence i move in shadows i let results speak
+  </p>
 
 <h2 align="center"><img src="https://img.icons8.com/?size=100&id=86812&format=png&color=FFDF80ff" width="20"> Connect With Me
 </h2>
@@ -106,23 +106,6 @@
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
-
-  <h2 align="center">
-  <img src="https://img.icons8.com/?size=100&id=8302&format=png&color=FFDF80ff" width="20"> GitHub Stats
-  </h2>
-
-  <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=Zeldriskinng44&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=true&count_private=true&theme=react" height="150" />
-    <img src="https://streak-stats.demolab.com?user=Zeldriskinng44&locale=en&mode=daily&theme=react" height="150" />
-  </div>
-
-  <h2 align="center" >
-  <img src="https://img.icons8.com/?size=100&id=10249&format=png&color=FFDF80ff" width="20"> Languages Used
-  </h2>
-
-  <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Zeldriskinng44&layout=compact&langs_count=8&theme=react" height="150" />
-  </div>
 
   <h2 align="center">
   <img src="https://img.icons8.com/?size=100&id=9762&format=png&color=FFDF80ff" width="20"> Trophy Case & Contribution Graph 
